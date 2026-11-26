@@ -752,6 +752,8 @@ footer.site p{margin:0;}
   display:grid; grid-template-columns:1fr 1fr; gap:46px;
   align-items:center; max-width:1000px;
 }
+/* dvi ir daugiau kortelių: tarpas tarp jų */
+#events .event + .event{margin-top:54px;}
 #events .event-photo{margin:0;}
 #events .event-photo img{
   display:block; width:100%; height:auto; border-radius:3px;
@@ -803,10 +805,10 @@ footer.site p{margin:0;}
 #events .event-extra:hover{color:var(--accent); border-bottom-color:var(--accent);}
 /* Viskas šioje sekcijoje lygiuojasi į kairę — centruota eilutė
    nebeturėtų į ką atsiremti ir atrodytų pakibusi. */
-/* Nuotrauka ir motto — vienas blokas, tad jie centruojasi kartu ir
-   eilutė visada lieka iškart po kadru. */
+/* Su dviem renginiais motto nebegali likti po viena nuotrauka — jis
+   užbaigia visą sekciją ir lygiuojasi su antrašte. */
 #events .event-end{
-  margin:22px 0 0; text-align:center;
+  margin:48px 0 0;
   font-family:'Playfair Display',Georgia,serif; font-size:21px; font-style:italic;
   color:var(--accent-muted);
 }
