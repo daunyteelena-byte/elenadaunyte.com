@@ -735,7 +735,7 @@ footer.site p{margin:0;}
 /* Tik šioje sekcijoje vietoj rombo — plona linija: kvietimui ji ramesnė
    nei sekcijos ženklas. Pasukimas nuimamas, kitaip linija stotų įstrižai. */
 #events .section-head::after{
-  width:100%; max-width:1000px; height:1px;
+  width:100%; max-width:720px; height:1px;
   transform:none;
   background:#cfe6e1;
   margin-top:24px;
@@ -748,9 +748,11 @@ footer.site p{margin:0;}
 
 /* Spalva tenka tik kvietimo tekstui — sekcija lieka ant to paties
    kreminio fono kaip visos kitos. */
+/* Plakatas ir nuotraukos yra plačios, tad jos guli virš teksto per visą
+   kortelės plotį — viskas sueina į vieną stulpelį ir nebesiskaido. */
 #events .event{
-  display:grid; grid-template-columns:1fr 1fr; gap:46px;
-  align-items:center; max-width:1000px;
+  display:grid; grid-template-columns:1fr; gap:26px;
+  max-width:720px;
 }
 /* dvi ir daugiau kortelių: tarpas tarp jų */
 #events .event + .event{margin-top:54px;}
