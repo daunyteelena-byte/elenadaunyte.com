@@ -805,13 +805,6 @@ footer.site p{margin:0;}
 #events .event-extra:hover{color:var(--accent); border-bottom-color:var(--accent);}
 /* Viskas šioje sekcijoje lygiuojasi į kairę — centruota eilutė
    nebeturėtų į ką atsiremti ir atrodytų pakibusi. */
-/* Su dviem renginiais motto nebegali likti po viena nuotrauka — jis
-   užbaigia visą sekciją ir lygiuojasi su antrašte. */
-#events .event-end{
-  margin:48px 0 0;
-  font-family:'Playfair Display',Georgia,serif; font-size:21px; font-style:italic;
-  color:var(--accent-muted);
-}
 @media (max-width:860px){
   #events .event{grid-template-columns:1fr; gap:24px;}
   #events .event-tx{padding:26px 22px;}
@@ -819,7 +812,6 @@ footer.site p{margin:0;}
   #events .event-left{display:contents;}
   #events .event-photo{order:1;}
   #events .event-tx{order:2;}
-  #events .event-end{order:3;}
   #events .event-day b{font-size:42px;}
   #events .event-tx{
   background:var(--bg-2); border-radius:3px;
@@ -828,5 +820,4 @@ footer.site p{margin:0;}
 #events .event-tx h3{font-size:23px;}
   #events .event-extra{display:block; margin:16px 0 0;}
   /* Telefone viskas vienoje kolonoje, tad centras turi į ką atsiremti. */
-  #events .event-end{margin-top:36px; text-align:center;}
 }
